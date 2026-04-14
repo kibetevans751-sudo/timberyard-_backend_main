@@ -1,0 +1,48 @@
+# Django Core
+Django==4.2.8
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+django-filter==23.5
+
+# Authentication
+djangorestframework-simplejwt==5.3.1
+PyJWT==2.8.0
+
+# Database
+pymongo==3.12.3
+
+# Firebase
+firebase-admin==6.3.0
+pyrebase4==4.7.1
+
+# Payment Integration (M-PESA)
+requests>=2.19.1,<2.30
+python-decouple==3.8
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Image Processing
+Pillow==10.1.0
+
+# Date & Time
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Utilities
+gunicorn==21.2.0
+whitenoise==6.6.0
+
+# Development Tools
+django-extensions==3.2.3
+
+# API Documentation
+drf-yasg==1.21.7
+
+# Celery for Background Tasks (Optional)
+# celery==5.3.4
+# redis==5.0.1
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
